@@ -37,7 +37,7 @@
 **/.venv/
 
 # Environment Configurations
-**/env/
+**/.sim
 **/.env/
 **/.env
 **/.env.local/
